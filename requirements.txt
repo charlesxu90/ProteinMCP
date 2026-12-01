@@ -1,8 +1,7 @@
 loguru
 click
-subprocess
 fastmcp
 requests
-yaml
+PyYAML
 matplotlib
 seaborn

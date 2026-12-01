@@ -24,11 +24,6 @@ if requirements_file.exists():
             for line in f
             if line.strip() and not line.startswith('#')
         ]
-    # Filter out built-in modules
-    builtin_modules = {'subprocess', 'yaml'}
-    requirements = [req for req in requirements if req not in builtin_modules]
-    # Fix yaml -> PyYAML
-    requirements = ['PyYAML' if req == 'yaml' else req for req in requirements]
 
 setup(
     name="proteinmcp",
